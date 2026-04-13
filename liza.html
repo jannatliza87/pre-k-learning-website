@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fun Learning World</title>
+
+<link rel="stylesheet" href="liza_style.css">
+<link rel="stylesheet" href="resposive.css">
+</head>
+
+<body>
+
+<header>
+    <h1 id="title">🌈 Fun Learning World</h1>
+</header>
+
+<nav>
+    <a href="#colors">Colors</a>
+    <a href="#numbers">Numbers</a>
+    <a href="#animals">Animals</a>
+    <a href="#shapes">Shapes</a>
+</nav>
+
+<main>
+
+<!-- COLORS -->
+<section id="colors">
+    <h2>🎨 Colors</h2>
+    <div class="box red" onclick="playSound()">Red</div>
+    <div class="box blue" onclick="playSound()">Blue</div>
+    <div class="box green" onclick="playSound()">Green</div>
+</section>
+
+<!-- NUMBERS -->
+<section id="numbers">
+    <h2>🔢 Numbers</h2>
+    <div class="box" onclick="showModal('1')">1</div>
+    <div class="box" onclick="showModal('2')">2</div>
+    <div class="box" onclick="showModal('3')">3</div>
+</section>
+
+<!-- MODAL -->
+<div id="modal" class="modal">
+    <div class="modal-content">
+        <span onclick="closeModal()">❌</span>
+        <p id="modalText"></p>
+    </div>
+</div>
+
+<!-- ANIMALS (SLIDER) -->
+<section id="animals">
+    <h2>🐶 Animals</h2>
+    <img class="slide" src="https://placekitten.com/300/200">
+    <img class="slide" src="https://placebear.com/300/200" style="display:none;">
+    <img class="slide" src="https://placekitten.com/301/200" style="display:none;">
+    <br><br>
+    <button onclick="nextSlide()">Next ➡</button>
+</section>
+
+<!-- SHAPES -->
+<section id="shapes">
+    <h2>🔷 Shapes</h2>
+    <div class="circle"></div>
+    <div class="square"></div>
+</section>
+
+</main>
+
+<button id="topBtn" onclick="topFunction()">⬆ Top</button>
+
+<footer>
+    <p>Created by Jannat Liza</p>
+</footer>
+
+<script src="liza.js"></script>
+</body>
+</html>
